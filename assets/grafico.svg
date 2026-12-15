@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#a9743f"/>
+<line x1="0" y1="0" x2="0" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="118" y1="0" x2="118" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="236" y1="0" x2="236" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="354" y1="0" x2="354" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="472" y1="0" x2="472" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="590" y1="0" x2="590" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<line x1="708" y1="0" x2="708" y2="460" stroke="#8a5a2e" stroke-width="4"/>
+<text x="48" y="60" font-family="Georgia" font-size="30" fill="#2e1c0e">Bancada — medidas da peça</text>
+<text x="48" y="90" font-family="monospace" font-size="16" fill="#3d2812">38 linhas · 2 funções · 6 passos numerados</text>
+<text x="48" y="144" font-family="monospace" font-size="15" fill="#2e1c0e">complexidade total</text>
+<rect x="300" y="126" width="240" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="548" y="144" font-family="monospace" font-size="15" fill="#2e1c0e">15</text>
+<text x="48" y="190" font-family="monospace" font-size="15" fill="#2e1c0e">números mágicos</text>
+<rect x="300" y="172" width="400" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="708" y="190" font-family="monospace" font-size="15" fill="#2e1c0e">25</text>
+<text x="48" y="236" font-family="monospace" font-size="15" fill="#2e1c0e">profundidade máxima</text>
+<rect x="300" y="218" width="80" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="388" y="236" font-family="monospace" font-size="15" fill="#2e1c0e">5</text>
+<text x="48" y="282" font-family="monospace" font-size="15" fill="#2e1c0e">linhas duplicadas</text>
+<rect x="300" y="264" width="48" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="356" y="282" font-family="monospace" font-size="15" fill="#2e1c0e">3</text>
+<text x="48" y="328" font-family="monospace" font-size="15" fill="#2e1c0e">linhas longas</text>
+<rect x="300" y="310" width="16" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="324" y="328" font-family="monospace" font-size="15" fill="#2e1c0e">1</text>
+<text x="48" y="374" font-family="monospace" font-size="15" fill="#2e1c0e">passos do plano</text>
+<rect x="300" y="356" width="96" height="24" fill="#e8c98f" stroke="#6e4a22"/>
+<text x="404" y="374" font-family="monospace" font-size="15" fill="#2e1c0e">6</text>
+</svg>
